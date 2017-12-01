@@ -5,6 +5,11 @@ Welcome to the iaforall wiki!
 * NodeJS 
 * SQLite + Mysql (_via_ [Sequelize](http://docs.sequelizejs.com/))
 
+# Outils  
+
+* Chat (RocketChat) 
+* Trello  
+
 # Vie de l'équipe 
 
 ## Rétrospectives 
