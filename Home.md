@@ -15,4 +15,4 @@ Welcome to the iaforall wiki!
 ## Rétrospectives 
 
 * [Retro sprint 1](https://github.com/WildCodeSchool/iaforall/wiki/Retro-sprint-1)
-* [Retro sprint 2](https://github.com/WildCodeSchool/iaforall/wiki/Retro-sprint-2)
+* [Retro sprint 2](https://github.com/WildCodeSchool/iaforall/wiki/Retro-sprint-2) / [CR sprint 2](https://github.com/WildCodeSchool/iaforall/wiki/CR-Sprint-2)
