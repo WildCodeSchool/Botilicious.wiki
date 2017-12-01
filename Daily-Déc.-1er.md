@@ -9,6 +9,7 @@ Tâches dans le Trello :
 * Copier la procédure Sequelize dans le wiki
 * package.json à éditer pour faire le "npm install" et autres actions automatiquement
 * Vérifier les types dans seeders
+* Coller la séquence Sequelize dans le wiki
 
 ## Mise au point du workflow :
 * Communication : Commenter code, chaque PR commentées dans le wiki, mettre son nom sur les tâches
