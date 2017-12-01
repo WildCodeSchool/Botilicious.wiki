@@ -4,11 +4,11 @@ Les PR sur la dev
 * Obtenir la météo exactement à la date visée
  
 [PR #21](https://github.com/WildCodeSchool/iaforall/pull/21) : 
-* Spécification des données générées par faker (adresse, password ...)
+* Spécification des données générées par faker (adresse, password ...) (BC)
 
 ***
 
 Les PR sur la master
 
-[PR #22] (https://github.com/WildCodeSchool/iaforall/pull/22) :
-* La première vraie PR sur la Master avec du code qui fonctionne 👍 
+[PR #22](https://github.com/WildCodeSchool/iaforall/pull/22) :
+* La première vraie PR sur la Master avec du code qui fonctionne 👍 (CV)
