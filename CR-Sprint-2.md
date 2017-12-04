@@ -1,4 +1,4 @@
-# Daily Vendredi 1er décembre
+# Vendredi 1er décembre
 
 ## To do : 
 Tâches dans le Trello : 
