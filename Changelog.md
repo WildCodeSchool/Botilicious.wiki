@@ -1,6 +1,6 @@
 Les PR sur la dev
 
-[PR #17](https://github.com/WildCodeSchool/iaforall/pull/17) : 
+[PR #17](https://github.com/WildCodeSchool/iaforall/pull/17) : (FD)
 * Obtenir la météo exactement à la date visée
 
 [PR #20](https://github.com/WildCodeSchool/iaforall/pull/20) :
