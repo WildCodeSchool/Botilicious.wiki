@@ -37,9 +37,9 @@ fichier 'config.json', dans le dossier config :
 >
 >   "development": {
 >
-> 	"dialect": "sqlite",
+>     "dialect": "sqlite",
 >
-> 	"storage": "./db/dev.sqlite"
+>     "storage": "./db/dev.sqlite"
 >
 >   },
 >
