@@ -1,1 +1,282 @@
-A venir
+### Créer un projet node-express, nommé ici testbdd
+$ express testbdd --pug --git
+
+$ cd testbdd
+$ git init
+
+
+### Installer sequelize et sqlite
+$ npm install --save sequelize
+
+$ sudo npm install --save -g sqlite3
+
+
+### Installer l'outil ligne de commande de sequelize
+$ sudo npm install -g sequelize-cli
+
+
+### Créer les dossiers propres à Sequelize
+$ sequelize init
+
+$ mkdir db
+
+
+### Créer les modèles de deux tables
+$ sequelize model:create --name User --attributes "firstname:string, lastname:string"
+
+$ sequelize model:create --name Chatbot --attributes "name:string, description:string urlapi:string"
+
+
+> Des fichiers User et Chatbot apparaissent dans le dossier models et migrations
+
+### Changer la configuration des bdd
+fichier 'config.json', dans le dossier config :
+
+> {
+>
+>   "development": {
+>
+> 	"dialect": "sqlite",
+>
+> 	"storage": "./db/dev.sqlite"
+>
+>   },
+>
+>   "test": {
+>
+>     "username": "root",
+>
+>     "password": "root",
+>
+>     "database": "database_test",
+>
+>     "host": "127.0.0.1",
+>
+>     "dialect": "mysql"
+>
+>   },
+>
+>   "production": {
+>
+>     "username": "root",
+>
+>     "password": "root",
+>
+>     "database": "database_production",
+>
+>     "host": "127.0.0.1",
+>
+>     "dialect": "mysql"
+>
+>   }
+>
+> }
+
+
+
+### Définir ses cardinalités ("associations" dans Sequelize) :
+Dans le cas général, préciser dans chaque modèle :
+
+> (pour du 0,n) dans les deux sens
+>
+> ...
+>
+> 	associate: function(models) {
+>
+> 	  Chatbot.belongsToMany(models.User, {foreignKey:"chatbotId", through:"User_has_Chatbot"});
+>
+> 	}
+>
+> ...
+>
+> et
+>
+> ...
+>
+> 	associate: function(models) {
+>
+> 	  User.hasMany(models.Chatbot, {foreignKey:"userId", through:"User_has_Chatbot"});
+>
+> 	}
+>
+> ...
+
+
+> (pour du 0,1)
+>
+> ...
+>
+> 	associate: function(models) {
+>
+> 	  Chatbot.belongsTo(models.User);
+>
+> 	}
+>
+> ...
+>
+> ...
+>
+> 	associate: function(models) {
+>
+> 	  User.hasOne(models.Chatbot);
+>
+> 	}
+>
+> ...
+
+Dans notre cas, modifier user.js :
+
+>   var User = sequelize.define('User', {
+>
+>     firstname: DataTypes.STRING,
+>
+>     lastname: DataTypes.STRING
+>
+>   }, {
+>
+>     classMethods: {
+>
+>       associate: function(models) {
+>
+>        // associations can be defined here
+>
+>       }
+>
+>     }
+>
+>   });
+
+à changer en :
+
+>   var User = sequelize.define('User', {
+>
+>     firstname: DataTypes.STRING,
+>
+>     lastname: DataTypes.STRING
+>
+>   }**);**
+
+>   **User.associate = function(models) {**
+>
+>     User.hasMany(models.Chatbot, {foreignKey:"userId", through:"User_has_Chatbot"});
+>
+>   };
+
+
+Dans notre cas, modifier chatbot.js de la même manière:
+
+>   }, {
+>
+>     classMethods: {
+>
+>       associate: function(models) {
+>
+>        // associations can be defined here
+>
+>       }
+>
+>     }
+>
+>   });
+
+devient
+
+>   }**);**
+
+>   **Chatbot.associate = function(models) {**
+>
+>         Chatbot.belongsTo(models.User, {foreignKey:"chatbotId", through:"User_has_Chatbot"});
+>
+>       }
+>
+>     }
+
+
+
+
+
+### Démarrer la création des tables basiques ("migration" dans Sequelize)
+
+$ sequelize db:migrate
+
+
+sortie :
+> Sequelize CLI [Node: 8.9.0, CLI: 3.1.0, ORM: 4.23.1]
+
+> WARNING: This version of Sequelize CLI is not fully compatible with Sequelize v4. https://github.com/sequelize/cli#sequelize-support
+
+> Loaded configuration file "config/config.json".
+>
+> Using environment "development".
+>
+> sequelize deprecated String based operators are now deprecated. Please use Symbol based operators for better security, read more at http://docs.sequelizejs.com/manual/tutorial/querying.html#operators node_modules/sequelize/lib/sequelize.js:236:13
+>
+> == 20171128160626-create-user: migrating =======
+>
+> == 20171128160626-create-user: migrated (0.252s)
+>
+> == 20171128160934-create-chatbot: migrating =======
+>
+> == 20171128160934-create-chatbot: migrated (0.215s)
+
+
+
+### Modifier bin/www :
+
+
+> server.listen(port);
+
+
+devient
+
+> const models = require("../models");
+>
+> models.sequelize.sync().then(function () {
+>
+>   server.listen(port);
+>
+> });
+
+
+Il faut lancer le serveur pour voir les Foreign Keys et tables de liaisons être créées.
+
+# Optionnel :
+
+### Pour vérifier quelles tables sont déjà créees :
+$ sqlite3 db/database.sqlite
+
+> "> .schema" puis 'Entrée'
+
+> CREATE TABLE `SequelizeMeta` (`name` VARCHAR(255) NOT NULL UNIQUE PRIMARY KEY, UNIQUE (`name`));
+>
+> CREATE TABLE `Users` (`id` INTEGER PRIMARY KEY AUTOINCREMENT, `firstname` VARCHAR(255), `lastname` VARCHAR(255), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+>
+> CREATE TABLE `Chatbots` (`id` INTEGER PRIMARY KEY AUTOINCREMENT, `name` VARCHAR(255), `description` VARCHAR(255), `urlapi` VARCHAR(255), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+
+
+> "> .tables" puis 'Entrée'
+
+
+> Chatbots    SequelizeMeta    Users
+
+
+
+### On a rentré des données à partir du terminal pour voir :
+
+> "> INSERT INTO Users VALUES (null, "Bob","Bob","2017-10-10 00:00:00", "2017-10-10 00:00:00");
+
+> "> SELECT * FROM Users;
+
+1|Bob|Bob|2017-10-10 00:00:00|2017-10-10 00:00:00
+
+
+> INSERT INTO Chatbots VALUES (null, "Bot1","First bot", "http://localhost/", "2017-10-10 00:00:00", "2017-10-10 00:00:00");
+
+> SELECT * FROM Chatbots;
+
+1|Bot1|First bot|http://localhost/|2017-10-10 00:00:00|2017-10-10 00:00:00
+
+
+> "> .tables" puis 'Entrée'
+
+Chatbots       SequelizeMeta  Users
