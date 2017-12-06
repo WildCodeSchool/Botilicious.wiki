@@ -250,8 +250,10 @@ Il faut lancer le serveur pour voir les Foreign Keys et tables de liaisons être
 ### Pour vérifier quelles tables sont déjà créees :
 $ sqlite3 db/dev.sqlite
 
-> "> .schema" puis 'Entrée'
+.schema
+> puis 'Entrée'
 
+résultat :
 > CREATE TABLE `SequelizeMeta` (`name` VARCHAR(255) NOT NULL UNIQUE PRIMARY KEY, UNIQUE (`name`));
 >
 > CREATE TABLE `Users` (`id` INTEGER PRIMARY KEY AUTOINCREMENT, `firstname` VARCHAR(255), `lastname` VARCHAR(255), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
@@ -259,10 +261,10 @@ $ sqlite3 db/dev.sqlite
 > CREATE TABLE `Chatbots` (`id` INTEGER PRIMARY KEY AUTOINCREMENT, `name` VARCHAR(255), `description` VARCHAR(255), `urlapi` VARCHAR(255), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
 > CREATE TABLE `User_has_Chatbot` (`createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER NOT NULL REFERENCES `Users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE, `ChatbotId` INTEGER NOT NULL REFERENCES `Chatbots` (`id`) ON DELETE CASCADE ON UPDATE CASCADE, PRIMARY KEY (`userId`, `ChatbotId`));
 
+.tables
+> puis 'Entrée'
 
-
-> "> .tables" puis 'Entrée'
-
+résultat :
 
 > Chatbots    SequelizeMeta    Users
 
@@ -283,7 +285,8 @@ $ sqlite3 db/dev.sqlite
 
 1|Bot1|First bot|http://localhost/|2017-10-10 00:00:00|2017-10-10 00:00:00
 
+.tables
+> puis 'Entrée'
 
-> "> .tables" puis 'Entrée'
-
+résultat :
 Chatbots    SequelizeMeta    Users
