@@ -9,8 +9,10 @@ $ cd testbdd
 ### Installer sequelize et sqlite
 $ npm install --save sequelize
 
-// installation de sqlite3 en global
+Installation de sqlite3 en global : 
+
 $ sudo npm install --save -g sqlite3
+
 -> saisissez votre mot de passe root à la demande
 
 ### Installer l'outil ligne de commande de sequelize
@@ -20,7 +22,8 @@ $ sudo npm install -g sequelize-cli
 ### Créer les dossiers propres à Sequelize (models, migrations, seeders et config)
 $ sequelize init
 
-// créer un dossier pour accueillir la base sqlite
+Créer un dossier pour accueillir la base sqlite : 
+
 $ mkdir db
 
 
