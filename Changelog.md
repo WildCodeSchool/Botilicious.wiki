@@ -9,6 +9,9 @@ Les PR sur la dev
 [PR #21](https://github.com/WildCodeSchool/iaforall/pull/21) : 
 * Spécification des données générées par faker (adresse, password ...) (BC)
 
+[PR #23] (https://github.com/WildCodeSchool/iaforall/pull/23) :
+* Installation du validator sur le formulaire de login (connexion), soit deux fichiers concernés (login.pug et controllers/Indexes.js) + une mise à jour dans le fichier routes/index.js (CV 20171206)
+
 ***
 
 Les PR sur la master
