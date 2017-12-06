@@ -23,7 +23,7 @@ Les PR sur la dev
 [PR #27](https://github.com/WildCodeSchool/iaforall/pull/27) 
 * Mises à jour sur les controllers (JD)
 
-[PR #27](https://github.com/WildCodeSchool/iaforall/pull/28) 
+[PR #28](https://github.com/WildCodeSchool/iaforall/pull/28) 
 * Création des routes en post pour ajouter les informations des formulaires dans la bdd (BC)
 
 ***
