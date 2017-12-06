@@ -20,6 +20,9 @@ Les PR sur la dev
 [PR #26](https://github.com/WildCodeSchool/iaforall/pull/26) :
 * Package json à jour, tâches automatiques après 'npm install' (CV)
 
+[PR #27](https://github.com/WildCodeSchool/iaforall/pull/27) 
+* Mises à jour sur les controllers (JD)
+
 ***
 
 Les PR sur la master
