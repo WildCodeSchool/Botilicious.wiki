@@ -232,7 +232,7 @@ Il faut lancer le serveur pour voir les Foreign Keys et tables de liaisons être
 
 # Optionnel :
 
-### Pour vérifier quelles tables ont été générées par le module sequelize :
+### Pour vérifier quelles tables ont été générées par le module sequelize, en local dans le dossier db/ :
 $ sqlite3 db/dev.sqlite
 
 .schema
