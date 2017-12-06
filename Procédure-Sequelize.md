@@ -3,80 +3,66 @@ $ express testbdd --pug
 
 $ cd testbdd
 
-$ git init
+(éventuellement $ git init)
 
 
 ### Installer sequelize et sqlite
 $ npm install --save sequelize
 
+// installation de sqlite3 en global
 $ sudo npm install --save -g sqlite3
-
+-> saisissez votre mot de passe root à la demande
 
 ### Installer l'outil ligne de commande de sequelize
 $ sudo npm install -g sequelize-cli
 
 
-### Créer les dossiers propres à Sequelize
+### Créer les dossiers propres à Sequelize (models, migrations, seeders et config)
 $ sequelize init
 
+// créer un dossier pour accueillir la base sqlite
 $ mkdir db
 
 
-### Créer les modèles de deux tables
+### Créer les modèles de deux tables, **en anglais et au singulier**.
 $ sequelize model:create --name User --attributes "firstname:string, lastname:string"
 
 $ sequelize model:create --name Chatbot --attributes "name:string, description:string urlapi:string"
-
 
 > Des fichiers User et Chatbot apparaissent dans le dossier models et migrations
 
 ### Changer la configuration des bdd
 fichier 'config.json', dans le dossier config :
 
-> {
->
->   "development": {
->
->     "dialect": "sqlite",
->
->     "storage": "./db/dev.sqlite"
->
->   },
->
 >   "test": {
 >
 >     "username": "root",
 >
 >     "password": "root",
 >
->     "database": "database_test",
+>     "database": "database_development",
 >
 >     "host": "127.0.0.1",
 >
 >     "dialect": "mysql"
 >
 >   },
->
->   "production": {
->
->     "username": "root",
->
->     "password": "root",
->
->     "database": "database_production",
->
->     "host": "127.0.0.1",
->
->     "dialect": "mysql"
->
->   }
->
-> }
 
+devient
+
+> {
+>
+>   "development": {
+>
+> 	"dialect": "sqlite",
+>
+> 	"storage": "./db/dev.sqlite"
+>
+>   },
 
 
 ### Définir ses cardinalités ("associations" dans Sequelize) :
-Dans le cas général, préciser dans chaque modèle :
+Dans le cas général (dans notre cas précis voir ci-dessous), préciser dans chaque modèle :
 
 > (pour du 0,n) dans les deux sens
 >
@@ -126,6 +112,7 @@ Dans le cas général, préciser dans chaque modèle :
 > ...
 
 Dans notre cas, modifier models/user.js :
+(changement après la première fermeture d'accolade } ligne 4)
 
 >   var User = sequelize.define('User', {
 >
@@ -149,20 +136,20 @@ Dans notre cas, modifier models/user.js :
 
 à changer en :
 
->   var User = sequelize.define('User', {
->
->     firstname: DataTypes.STRING,
->
->     lastname: DataTypes.STRING
->
->   }**);**
+'''   var User = sequelize.define('User', {
 
->   **User.associate = function(models) {**
->
->     User.belongsToMany(models.Chatbot, {foreignKey:"userId", through:"User_has_Chatbot"});
->
->   };
+     firstname: DataTypes.STRING,
 
+     lastname: DataTypes.STRING
+
+   }**);**
+ 
+   **User.associate = function(models) {**
+
+     User.belongsToMany(models.Chatbot, {foreignKey:"userId", through:"User_has_Chatbot"});
+
+   };
+'''
 
 Dans notre cas, modifier models/chatbot.js de la même manière:
 
@@ -189,9 +176,6 @@ devient
 >         Chatbot.belongsTo(models.User, {foreignKey:"chatbotId", through:"User_has_Chatbot"});
 >
 >       }
->
->     }
-
 
 
 
@@ -229,6 +213,7 @@ sortie :
 
 
 devient
+(compléter la ligne)
 
 > const models = require("../models");
 >
@@ -247,7 +232,7 @@ Il faut lancer le serveur pour voir les Foreign Keys et tables de liaisons être
 
 # Optionnel :
 
-### Pour vérifier quelles tables sont déjà créees :
+### Pour vérifier quelles tables ont été générées par le module sequelize :
 $ sqlite3 db/dev.sqlite
 
 .schema
