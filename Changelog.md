@@ -23,11 +23,6 @@ Les PR sur la dev
 [PR #27](https://github.com/WildCodeSchool/iaforall/pull/27) :
 * Route en post du formulaire d'inscription
 
-
-
-[PR #24](https://github.com/WildCodeSchool/iaforall/pull/24) :
-* Route en post du formulaire d'inscription
-
 ***
 
 Les PR sur la master
