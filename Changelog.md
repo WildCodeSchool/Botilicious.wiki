@@ -13,15 +13,12 @@ Les PR sur la dev
 * Installation du validator sur le formulaire de login (connexion), soit deux fichiers concernés (login.pug et controllers/Indexes.js) + une mise à jour dans le fichier routes/index.js (CV 20171206)
 
 [PR #24](https://github.com/WildCodeSchool/iaforall/pull/24) :
-* Route en post du formulaire d'inscription
+* Route en post du formulaire d'inscription (BC)
 
 -> Avec [commit suivant](https://github.com/WildCodeSchool/iaforall/commit/1dc9756676aed0ce47e2410894eb522178a0ffe2)
 
 [PR #26](https://github.com/WildCodeSchool/iaforall/pull/26) :
-* Package json à jour, tâches automatiques après 'npm install'
-
-[PR #27](https://github.com/WildCodeSchool/iaforall/pull/27) :
-* Route en post du formulaire d'inscription
+* Package json à jour, tâches automatiques après 'npm install' (CV)
 
 ***
 
