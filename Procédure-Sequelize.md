@@ -125,7 +125,7 @@ Dans le cas général, préciser dans chaque modèle :
 >
 > ...
 
-Dans notre cas, modifier user.js :
+Dans notre cas, modifier models/user.js :
 
 >   var User = sequelize.define('User', {
 >
@@ -159,12 +159,12 @@ Dans notre cas, modifier user.js :
 
 >   **User.associate = function(models) {**
 >
->     User.hasMany(models.Chatbot, {foreignKey:"userId", through:"User_has_Chatbot"});
+>     User.belongsToMany(models.Chatbot, {foreignKey:"userId", through:"User_has_Chatbot"});
 >
 >   };
 
 
-Dans notre cas, modifier chatbot.js de la même manière:
+Dans notre cas, modifier models/chatbot.js de la même manière:
 
 >   }, {
 >
@@ -241,10 +241,14 @@ devient
 
 Il faut lancer le serveur pour voir les Foreign Keys et tables de liaisons être créées.
 
+> $ npm install
+
+> $ node bin/www
+
 # Optionnel :
 
 ### Pour vérifier quelles tables sont déjà créees :
-$ sqlite3 db/database.sqlite
+$ sqlite3 db/dev.sqlite
 
 > "> .schema" puis 'Entrée'
 
@@ -253,6 +257,8 @@ $ sqlite3 db/database.sqlite
 > CREATE TABLE `Users` (`id` INTEGER PRIMARY KEY AUTOINCREMENT, `firstname` VARCHAR(255), `lastname` VARCHAR(255), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
 >
 > CREATE TABLE `Chatbots` (`id` INTEGER PRIMARY KEY AUTOINCREMENT, `name` VARCHAR(255), `description` VARCHAR(255), `urlapi` VARCHAR(255), `createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL);
+> CREATE TABLE `User_has_Chatbot` (`createdAt` DATETIME NOT NULL, `updatedAt` DATETIME NOT NULL, `userId` INTEGER NOT NULL REFERENCES `Users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE, `ChatbotId` INTEGER NOT NULL REFERENCES `Chatbots` (`id`) ON DELETE CASCADE ON UPDATE CASCADE, PRIMARY KEY (`userId`, `ChatbotId`));
+
 
 
 > "> .tables" puis 'Entrée'
@@ -280,4 +286,4 @@ $ sqlite3 db/database.sqlite
 
 > "> .tables" puis 'Entrée'
 
-Chatbots       SequelizeMeta  Users
+Chatbots    SequelizeMeta    Users
