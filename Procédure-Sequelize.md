@@ -1,7 +1,8 @@
 ### Créer un projet node-express, nommé ici testbdd
-$ express testbdd --pug --git
+$ express testbdd --pug
 
 $ cd testbdd
+
 $ git init
 
 
