@@ -24,7 +24,7 @@ Les PR sur la dev
 * Mises à jour sur les controllers (JD)
 
 [PR #28](https://github.com/WildCodeSchool/iaforall/pull/28) 
-* Création des routes en post pour ajouter les informations des formulaires dans la bdd (BC)
+* Création des routes en post pour ajouter les informations des formulaires dans la bdd (BC), rajout de la session connectée pour accéder à la page du chatbot
 
 ***
 
