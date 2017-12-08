@@ -1,4 +1,4 @@
-_Vendredi 8 décembre 2017 / 10h->11h_
+_Vendredi 8 décembre 2017 / 10h30->11h_
 
 # Rétrospective Blanche-neige
 
@@ -31,10 +31,14 @@ Répartitions des points :
 
 ### Forces
 
-
+* Déploiement du projet simplifié (scripts de postinstall) 
+* MVC
+* Tout responsive 
 
 ### Faiblesses
 
+* Revoir les promesses
+* Privilégier la syntaxe [JSDoc](http://usejsdoc.org/) pour les commentaires 
 
 ## Partie 4 - Actions
 
