@@ -37,7 +37,7 @@ Répartitions des points :
 
 ### Faiblesses
 
-* Revoir les promesses
+* Voir les promesses
 * Privilégier la syntaxe [JSDoc](http://usejsdoc.org/) pour les commentaires 
 
 ## Partie 4 - Actions
