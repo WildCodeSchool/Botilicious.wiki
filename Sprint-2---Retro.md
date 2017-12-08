@@ -37,7 +37,7 @@ Répartitions des points :
 ## Partie 3 - Démo
 
 ### Forces
-*Un back plus moderne et organisé
+* Un back plus moderne et organisé
 
 ### Faiblesses
 * Pas de nouvelles fonctionnalités
