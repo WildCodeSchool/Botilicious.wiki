@@ -1,4 +1,4 @@
-_Vendredi 8 décembre 2017 / 10h30->11h_
+_Vendredi 8 décembre 2017 / 10h30->11h30_
 
 # Rétrospective Blanche-neige
 
