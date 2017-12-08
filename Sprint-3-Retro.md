@@ -39,6 +39,7 @@ Répartitions des points :
 
 * Voir les promesses
 * Privilégier la syntaxe [JSDoc](http://usejsdoc.org/) pour les commentaires 
+* Revoir la structure MVC
 
 ## Partie 4 - Actions
 
