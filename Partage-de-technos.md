@@ -1,6 +1,9 @@
 # Agilité 
 
 # React 
+* AJAX Requests in React: How and Where to Fetch Data - [daveceddia.com](https://daveceddia.com/where-fetch-data-componentwillmount-vs-componentdidmount)
+* Where to Fetch Data: componentWillMount vs componentDidMount - [daveceddia.com](https://daveceddia.com/where-fetch-data-componentwillmount-vs-componentdidmount/)
+* Create React App with an Express Backend - [daveceddia.com](https://daveceddia.com/create-react-app-express-backend/)
 
 # NodeJS
 
