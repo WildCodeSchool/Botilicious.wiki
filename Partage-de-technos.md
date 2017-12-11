@@ -9,6 +9,11 @@
 
 # NodeJS
 
+# Modèle MVC
+
+* https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
+* https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture
+
 # Chatbot 
 
 # Test 
