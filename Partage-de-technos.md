@@ -5,6 +5,7 @@
 * Where to Fetch Data: componentWillMount vs componentDidMount - [daveceddia.com](https://daveceddia.com/where-fetch-data-componentwillmount-vs-componentdidmount/)
 * Create React App with an Express Backend - [daveceddia.com](https://daveceddia.com/create-react-app-express-backend/)
 * Module pour tager des mots [react-tag-input](https://www.npmjs.com/package/react-tag-input)
+* Modèle de chat react [chat window react](https://codepen.io/jplhomer/pen/XmyJaY)
 
 # NodeJS
 
