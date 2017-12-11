@@ -14,7 +14,9 @@
 * https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
 * https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture
 
-# Chatbot 
+# Chatbot
+* [Recast.ai](recast.ai) : Ont leur propre moteur de conversation
+* [Dialog Flow](https://dialogflow.com/) : Utilise l'API Google de conversation
 
 # Test 
 
