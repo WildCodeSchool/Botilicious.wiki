@@ -3,21 +3,21 @@ Comment déployer le module faker avec sa base de données :
 `var faker = require('faker');`
 
 * logique pour transformer dans le nouvel état : c'est à dire que c'est ici que les données à insérer dans la bdd seront transmises
-module.exports = {up : function (queryInterface, Sequelize) {
+`module.exports = {up : function (queryInterface, Sequelize) {`
 
 * Dans le bout de code suivant, on indique quelle table de la bdd sera utilisée pour y inséré les données : 
-```return queryInterface.bulkInsert('users', [{
-      firstname: faker.name.firstName(),
-      name: faker.name.lastName(),
+`return queryInterface.bulkInsert('users', [{`
+      `firstname: faker.name.firstName(),`
+      `name: faker.name.lastName(),`
 
 Il s'agit ici de la table 'users' dans laquelle on va ajouté des données dans le champs 'firstname' et 'name'. C'est donc à ce moment qu'on utilise faker pour générer des données aléatoires selon le type de donnée que l'on souhaite (ici 'firstName()' et 'lastName()').
 
 * On n'oublie pas de fermer la première fonction 'function (queryInterface, Sequelize)', ainsi que la deuxième avec son tableau 'queryInterface.bulkInsert('users', [{' : 
-``` }], {});
-},```
+` }], {});`
+`},`
 
 * logique pour annuler les modifications : on peut si l'on souhaite enlever des ajouts en bdd ou même détruire la table ciblée. On n'oublie pas de fermer l'accolade du 'module.export'
-```down: (queryInterface, Sequelize) => {
-    return queryInterface.bulkDelete('Users', null, {});
-  }
-};```
+`down: (queryInterface, Sequelize) => {`
+    `return queryInterface.bulkDelete('Users', null, {});`
+  `}`
+`};`
