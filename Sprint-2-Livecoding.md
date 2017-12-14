@@ -3,8 +3,7 @@ Comment déployer le module faker avec sa base de données :
 ```var faker = require('faker');```
 
 * logique pour transformer dans le nouvel état : c'est à dire que c'est ici que les données à insérer dans la bdd seront transmises
- ```module.exports = {
-  up : function (queryInterface, Sequelize) {
+```module.exports = {up : function (queryInterface, Sequelize) {```
 
 * Dans le bout de code suivant, on indique quelle table de la bdd sera utilisée pour y inséré les données : 
 ```return queryInterface.bulkInsert('users', [{
