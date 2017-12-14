@@ -39,6 +39,7 @@ Fabrice ;
 **Live coding**
 
 Organisation d’un Live Coding demain à 14h 
+
 Sujets : 
 * Module Faker,
 * CRUD réalisées par Fabrice
