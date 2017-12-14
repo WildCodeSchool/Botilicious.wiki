@@ -2,7 +2,7 @@ Comment déployer le module faker avec sa base de données :
 * introduire le module via la variable 
 ```var faker = require('faker');```
 
-* logique pour transformer dans le nouvel état : c'est à dire que c'est ici que les données à insérer dans la bdd seront transmises.
+* logique pour transformer dans le nouvel état : c'est à dire que c'est ici que les données à insérer dans la bdd seront transmises
 ```module.exports = {
   up : function (queryInterface, Sequelize) {```
 
