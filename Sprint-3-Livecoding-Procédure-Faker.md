@@ -1,7 +1,11 @@
 Comment déployer le module faker avec sa base de données : 
+* se déplacer dans le dossier seeders, et créer un fichier JS 
+
+`sequelize db:seed:all`
+
 * introduire le module via la variable
  
-`var faker = require('faker');`
+`const faker = require('faker');`
 
 ***
 
