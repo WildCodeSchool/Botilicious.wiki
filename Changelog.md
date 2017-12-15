@@ -27,7 +27,7 @@ Les PR sur la dev
 * Création des routes en post pour ajouter les informations des formulaires dans la bdd (BC), rajout de la session connectée pour accéder à la page du chatbot
 
 [PR #30](https://github.com/WildCodeSchool/iaforall/commit/ccbc07c2ebf6d9bc5dd239f859c5143cd32d8e1f)
-* Bugfix #30: Lien "accueil-> login" réparé
+* Bugfix #30: Lien "accueil-> login" réparé (FD)
 
 ***
 
