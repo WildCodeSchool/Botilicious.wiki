@@ -1,7 +1,7 @@
 Comment déployer le module faker avec sa base de données : 
 * se déplacer dans le dossier seeders, et créer un fichier JS 
 
-`sequelize db:seed:all`
+
 
 * introduire le module via la variable
  
@@ -38,3 +38,9 @@ Il s'agit ici de la table 'users' dans laquelle on va ajouté des données dans 
     `return queryInterface.bulkDelete('Users', null, {});`
   `}`
 `};`
+
+***
+
+* générer les données du fichiers avec la ligne de commande : 
+
+`sequelize db:seed:all`
