@@ -22,7 +22,7 @@ Comment déployer le module faker avec sa base de données :
       `firstname: faker.name.firstName(),`
       `name: faker.name.lastName(),`
 
-Il s'agit ici de la table 'users' dans laquelle on va ajouté des données dans le champs 'firstname' et 'name'. C'est donc à ce moment qu'on utilise faker pour générer des données aléatoires selon le type de donnée que l'on souhaite (ici 'firstName()' et 'lastName()').
+Il s'agit ici de la table 'users' dans laquelle on va ajouté des données dans le champs 'firstname' et 'name'. C'est donc à ce moment qu'on utilise faker pour générer des données aléatoires selon le type de donnée que l'on souhaite (ici 'firstName()' et 'lastName()'). Pour la doc de faker, et avoir accès à toutes les différentes données possibles : [faker](https://www.npmjs.com/package/faker)
 
 ***
 
