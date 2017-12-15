@@ -27,7 +27,8 @@
 * [ChaiHTTP](http://chaijs.com/plugins/chai-http/)
 * React : [Jest](https://facebook.github.io/jest/) & [Enzyme](https://github.com/airbnb/enzyme) / [tuto hackernoon](https://hackernoon.com/testing-react-components-with-jest-and-enzyme-41d592c174f) 
 
-# Faker : module npm [faker](https://www.npmjs.com/package/faker)
+# Faker : module npm 
+* [faker](https://www.npmjs.com/package/faker)
 
 
 # Random
