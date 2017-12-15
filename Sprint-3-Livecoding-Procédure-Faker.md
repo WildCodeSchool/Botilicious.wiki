@@ -1,5 +1,6 @@
 Comment déployer le module faker avec sa base de données : 
 * se déplacer dans le dossier seeders, et créer un fichier JS 
+
 `sequelize seed:create --name my-seed-file`
 
 
