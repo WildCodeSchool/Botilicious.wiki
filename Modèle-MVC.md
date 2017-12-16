@@ -37,7 +37,7 @@
 ### category
 
 ### chatbot
-- train.pug (ex. configchat)
+- chatbot.pug (ex. configchat)
 
 ### keyword
 
@@ -46,12 +46,14 @@
 ### sentence
 
 ### user
-- updateconfirmation
-- registered (ex. confirminscription)
-- deconnection (ex. deconnexion)
 - index
+- registered (ex. confirminscription)
 - login
 - forgottenpw (ex. oubli)
+- update
+- updateconfirmation
+- deconnection (ex. deconnexion)
+
 
 
 # controllers :
@@ -60,6 +62,7 @@ _GET_ sauf mention contraire
 
 ### Indexes
 - **index** (homepage - formulaire d'inscription)
+- **index** POST : formulaire d'inscription
 - **error404**
 - **email** POST
 
@@ -68,7 +71,7 @@ _GET_ sauf mention contraire
 
 
 ### Chatbots
-- **train** : interface principale
+- **chatbot** : interface principale
 -- ajout de phrase
 -- tag sur mots
 -- test du chatbot
@@ -92,10 +95,9 @@ _GET_ sauf mention contraire
 
 
 ### Users
-- **index** POST : formulaire d'inscription
-- **update** : formulaire pour update le profil
-- **update** POST : post pour prendre ce formulaire
 - **registered**
 - **login** GET+POST
-- **deconnection**
 - **forgotten password** (avec procédure d'envoi de mail et rappel du mot de passe)
+- **update** : formulaire pour update le profil
+- **update** POST : post pour prendre ce formulaire
+- **deconnection**
