@@ -29,6 +29,9 @@ Les PR sur la dev
 [PR #30](https://github.com/WildCodeSchool/iaforall/commit/ccbc07c2ebf6d9bc5dd239f859c5143cd32d8e1f)
 * Bugfix #30: Lien "accueil-> login" réparé (FD)
 
+[PR #32 - to be reviewed](https://github.com/WildCodeSchool/iaforall/pull/32)
+* Suivant le [document du wiki](https://github.com/WildCodeSchool/iaforall/wiki/Mod%C3%A8le-MVC), déplacement des blocs de code + renommage des liens, routes, fichiers.
+
 ***
 
 Les PR sur la master
