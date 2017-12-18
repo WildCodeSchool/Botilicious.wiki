@@ -38,3 +38,6 @@
 
 [PR #22](https://github.com/WildCodeSchool/iaforall/pull/22) :
 * La première vraie PR sur la Master avec du code qui fonctionne 👍 (CV)
+
+[PR #33 - to be reviewed](https://github.com/WildCodeSchool/iaforall/pull/33) :
+* Fin de sprint 3, 8 décembre.
