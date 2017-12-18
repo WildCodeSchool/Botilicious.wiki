@@ -29,8 +29,12 @@
 [PR #30](https://github.com/WildCodeSchool/iaforall/commit/ccbc07c2ebf6d9bc5dd239f859c5143cd32d8e1f)
 * Bugfix #30: Lien "accueil-> login" réparé (FD)
 
-[PR #32 - to be reviewed](https://github.com/WildCodeSchool/iaforall/pull/32)
-* Suivant le [document du wiki](https://github.com/WildCodeSchool/iaforall/wiki/Mod%C3%A8le-MVC), déplacement des blocs de code + renommage des liens, routes, fichiers.
+[PR #34](https://github.com/WildCodeSchool/iaforall/pull/34)
+* Maj des render avec la nouvelle structure de Views dans les Controllers (CV)
+* Maj de la structure des Views, noms identiques aux Controllers et redistribution des fichiers en fonction des thèmes (CV)
+
+[PR #36](https://github.com/WildCodeSchool/iaforall/pull/36)
+* Suivant le [document du wiki](https://github.com/WildCodeSchool/iaforall/wiki/Mod%C3%A8le-MVC), déplacement des blocs de code + renommage des liens, routes, fichiers. (FD)
 
 ***
 
