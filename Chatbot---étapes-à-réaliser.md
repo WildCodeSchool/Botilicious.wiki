@@ -10,7 +10,7 @@
 
 Liaison par des foreign keys.
 
-## Créer un enchaînement de phrases
+## Créer un enchaînement de phrases : parcours utilisateur
 - Version 1 : Une phrase, une seule réponse. Relation 1:1.
 
 ## Comparer des phrases
