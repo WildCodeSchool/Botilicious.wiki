@@ -13,7 +13,7 @@
 * Mettre à jour le trello cette Après-midi  
 
 
-**# 19 décembre ** 
+# 19 décembre
  
 * Une PR de la branche MVC4 sur DEV a été faite.   
  
@@ -23,5 +23,5 @@
            * Objectif: Voir comment intégrer les parties de chaque membres du groupes. Cette réunion sera 
                        également l'occasion d'éclaircir les étapes suivantes du projet.   
  
-* Fabrice : **A faire **--> Ajouter une case 'nouveaux tags' sur la page de configuration du chatbot.   
+* Fabrice : **A faire**--> Ajouter une case 'nouveaux tags' sur la page de configuration du chatbot.   
  
