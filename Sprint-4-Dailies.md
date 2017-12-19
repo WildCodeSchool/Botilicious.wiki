@@ -1,4 +1,4 @@
-**18 décembre**
+# **18 décembre**
  
 * Une PR de la dev sur master sera faite  
  
@@ -11,3 +11,17 @@
 
 * Live coding rapide cette après-midi pour présenter l'avencement du travail de Fabrice, Jérémy Balthazar   
 * Mettre à jour le trello cette Après-midi  
+
+
+**# 19 décembre ** 
+ 
+* Une PR de la branche MVC4 sur DEV a été faite.   
+ 
+**A faire** : Compléter les CRUD dans tous les fichiers (modèle MVC)  
+  
+**Aujourd'hui** : Voir Alexis pour faire un point général sur le projet 
+           * Objectif: Voir comment intégrer les parties de chaque membres du groupes. Cette réunion sera 
+                       également l'occasion d'éclaircir les étapes suivantes du projet.   
+ 
+* Fabrice : **A faire **--> Ajouter une case 'nouveaux tags' sur la page de configuration du chatbot.   
+ 
