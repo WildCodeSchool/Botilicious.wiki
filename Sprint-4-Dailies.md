@@ -1,4 +1,4 @@
-**18 décembre ** 
+**18 décembre**
  
 * Une PR de la dev sur master sera faite  
  
