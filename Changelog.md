@@ -3,7 +3,8 @@
 [PR #17](https://github.com/WildCodeSchool/iaforall/pull/17) : (FD)
 * Obtenir la météo exactement à la date visée
 
-[PR #20](https://github.com/WildCodeSchool/iaforall/pull/20) :
+[PR #20](https://github.com/WildCodeSchool/iaforall/pull/20) :+1: 
+
 * Sprint 2 complet et propre : MVC mis en place, Sequelize propre, Request au lieu de XMLhttpRequest, Seeds
  
 [PR #21](https://github.com/WildCodeSchool/iaforall/pull/21) : 
@@ -35,6 +36,11 @@
 
 [PR #36](https://github.com/WildCodeSchool/iaforall/pull/36)
 * Suivant le [document du wiki](https://github.com/WildCodeSchool/iaforall/wiki/Mod%C3%A8le-MVC), déplacement des blocs de code + renommage des liens, routes, fichiers. (FD)
+
+
+[PR #3&](https://github.com/WildCodeSchool/iaforall/pull/37)
+* CRUD Sentences ok, lecture des tags/keywords, marquer des mots comme keywords (FD).
+
 
 ***
 
