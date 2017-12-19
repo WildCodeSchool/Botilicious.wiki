@@ -38,7 +38,7 @@
 * Suivant le [document du wiki](https://github.com/WildCodeSchool/iaforall/wiki/Mod%C3%A8le-MVC), déplacement des blocs de code + renommage des liens, routes, fichiers. (FD)
 
 
-[PR #3&](https://github.com/WildCodeSchool/iaforall/pull/37)
+[PR #37](https://github.com/WildCodeSchool/iaforall/pull/37)
 * CRUD Sentences ok, lecture des tags/keywords, marquer des mots comme keywords (FD).
 
 
