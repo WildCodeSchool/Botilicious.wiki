@@ -41,6 +41,9 @@
 [PR #37](https://github.com/WildCodeSchool/iaforall/pull/37)
 * CRUD Sentences ok, lecture des tags/keywords, marquer des mots comme keywords (FD).
 
+[PR #38](https://github.com/WildCodeSchool/iaforall/pull/38)
+* Branche avec le front en React et l'installation du Linter
+
 
 ***
 
@@ -49,5 +52,5 @@
 [PR #22](https://github.com/WildCodeSchool/iaforall/pull/22) :
 * La première vraie PR sur la Master avec du code qui fonctionne 👍 (CV)
 
-[PR #33 - to be reviewed](https://github.com/WildCodeSchool/iaforall/pull/33) :
+[PR #33](https://github.com/WildCodeSchool/iaforall/pull/33) :
 * Fin de sprint 3, 8 décembre.
