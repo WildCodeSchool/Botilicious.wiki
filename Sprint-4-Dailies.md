@@ -9,8 +9,8 @@
  
 * Jeremy : Intégrer le module tag dans le projet + Voir comment intégrer le projet react dans le projet 3  
 
-* Live coding rapide cette après-midi pour présenter l'avencement du travail de Fabrice, Jérémy Balthazar   
-* Mettre à jour le trello cette Après-midi  
+* Live coding rapide cette après-midi pour présenter l’avancement du travail de Fabrice, Jérémy Balthazar   
+* Mettre à jour le trello cet Après-midi  
 
 
 # 19 décembre
