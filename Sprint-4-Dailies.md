@@ -31,7 +31,7 @@
 * démarre le travail sur les test unitaire aujourd'hui 
 * Reprend en charge la réalisation de la fenêtre de chat en react  
  
-**Balthazar** : à partager la branche "question réponse" dans le repo du projet  
+**Balthazar** : a partagé la branche "question réponse" dans le repo du projet.  
  
 **Jeremy** : réalisera une PR de la branche "tagreact" (contenant les deux serveurs node et react fonctionnelles) sur la dev    
  
