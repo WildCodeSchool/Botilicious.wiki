@@ -44,6 +44,8 @@
 [PR #38](https://github.com/WildCodeSchool/iaforall/pull/38)
 * Branche avec le front en React et l'installation du Linter
 
+[PR #40](https://github.com/WildCodeSchool/iaforall/pull/40)
+* Enchaînement Questions-Réponses simple 1:1 (fix [PR #39](https://github.com/WildCodeSchool/iaforall/pull/39))
 
 ***
 
