@@ -1,17 +1,17 @@
 # Features en back nécessaires
 
 ## Ajout de phrases d'exemple
-- CRUD complet
+✓ CRUD complet
 
 ## Marquer certains mots comme 'keyword'
-- Mots comme 'demain' marqué comme catégorie 'time'.
+✓ Mots comme 'demain' marqué comme catégorie 'time'.
 
 'demain' en table keyword, 'time' en table *Categories*.
 
-Liaison par des foreign keys.
+✓ Liaison par des foreign keys.
 
 ## Créer un enchaînement de phrases : parcours utilisateur
-- Version 1 : Une phrase, une seule réponse. Relation 1:1.
+✓ Version 1 : Une phrase, une seule réponse. Relation 1:1.
 
 ## Comparer des phrases
 - version 1 : Parcourir tous les mots de la phrase, retourner les mots qui sont des 'keywords'.
@@ -21,7 +21,7 @@ Liaison par des foreign keys.
 
 PUIS DEUX CHOIX :
 
--> On trouve la phrase "Quel temps fait-il <time> à <place> ?" dans les phrases
+-> On trouve la phrase "Quel temps fait-il <time> à <place> ?" dans les phrases. Cette phrase indique quelle est la suivante.
 
 OU BIEN
 
@@ -30,7 +30,9 @@ OU BIEN
 # Bonus 1
 
 ## Appel d'API
--> On fait appel à des informations issues de serveurs extérieurs. Version 1 réalisée : météo
+-> On fait appel à des informations issues de serveurs extérieurs.
+✓ Version 1 réalisée : météo
+- Permettre d'ajouter un module (avec une url d'appel d'API)
 
 # Bonus 2
 
