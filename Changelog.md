@@ -47,6 +47,12 @@
 [PR #40](https://github.com/WildCodeSchool/iaforall/pull/40)
 * Enchaînement Questions-Réponses simple 1:1 (fix [PR #39](https://github.com/WildCodeSchool/iaforall/pull/39))
 
+[PR #41](https://github.com/WildCodeSchool/iaforall/pull/41)
+* Tagging des mots d'une phrase
+* Ajout ponctuel de tags (ex. : 'time')
+* Ajout ponctuel de keyword (ex. : 'demain' <=> 'time')
+* Liste des keywords associés à un tag
+
 ***
 
 ## Les PR sur la master
