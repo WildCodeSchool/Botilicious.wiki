@@ -53,6 +53,9 @@
 * Ajout ponctuel de keyword (ex. : 'demain' <=> 'time')
 * Liste des keywords associés à un tag
 
+[PR #42](https://github.com/WildCodeSchool/iaforall/pull/42) (FD)
+* Corrections ESLint AirBnB appliquées
+
 ***
 
 ## Les PR sur la master
