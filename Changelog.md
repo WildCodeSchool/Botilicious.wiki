@@ -59,6 +59,9 @@
 [PR #43](https://github.com/WildCodeSchool/iaforall/pull/43) (FD)
 * champ uuid ajouté dans chaque table
 
+[PR #45](https://github.com/WildCodeSchool/iaforall/pull/45) (FD)
+* Login, requête sequelize est faite.
+
 ***
 
 ## Les PR sur la master
