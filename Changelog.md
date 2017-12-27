@@ -42,12 +42,12 @@
 * CRUD Sentences ok, lecture des tags/keywords, marquer des mots comme keywords (FD).
 
 [PR #38](https://github.com/WildCodeSchool/iaforall/pull/38)
-* Branche avec le front en React et l'installation du Linter
+* Branche avec le front en React et l'installation du Linter (CV)
 
 [PR #40](https://github.com/WildCodeSchool/iaforall/pull/40)
-* Enchaînement Questions-Réponses simple 1:1 (fix [PR #39](https://github.com/WildCodeSchool/iaforall/pull/39))
+* Enchaînement Questions-Réponses simple 1:1 (BC) (fix [PR #39](https://github.com/WildCodeSchool/iaforall/pull/39))
 
-[PR #41](https://github.com/WildCodeSchool/iaforall/pull/41)
+[PR #41](https://github.com/WildCodeSchool/iaforall/pull/41) (FD)
 * Tagging des mots d'une phrase
 * Ajout ponctuel de tags (ex. : 'time')
 * Ajout ponctuel de keyword (ex. : 'demain' <=> 'time')
