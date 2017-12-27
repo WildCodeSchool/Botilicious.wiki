@@ -56,6 +56,9 @@
 [PR #42](https://github.com/WildCodeSchool/iaforall/pull/42) (FD)
 * Corrections ESLint AirBnB appliquées
 
+[PR #43](https://github.com/WildCodeSchool/iaforall/pull/43) (FD)
+* champ uuid ajouté dans chaque table
+
 ***
 
 ## Les PR sur la master
