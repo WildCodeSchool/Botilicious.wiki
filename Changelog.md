@@ -62,8 +62,11 @@
 [PR #45](https://github.com/WildCodeSchool/iaforall/pull/45) (FD)
 * Login, requête sequelize est faite.
 
-[PR #46](https://github.com/WildCodeSchool/iaforall/pull/45) (FD)
+[PR #46](https://github.com/WildCodeSchool/iaforall/pull/46) (FD)
 * Nouveaux chatbot & module - front (pug) & back 
+
+[PR #47](https://github.com/WildCodeSchool/iaforall/pull/47) (FD)
+* **Inscription par le formulaire** : vérification de l'existence de l'utilisateur, écriture dans la base ; message d'erreur en cas de champ vide ou d'utilisateur déjà existant.
 
 ***
 
