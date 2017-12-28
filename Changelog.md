@@ -62,6 +62,9 @@
 [PR #45](https://github.com/WildCodeSchool/iaforall/pull/45) (FD)
 * Login, requête sequelize est faite.
 
+[PR #46](https://github.com/WildCodeSchool/iaforall/pull/45) (FD)
+* Nouveaux chatbot & module - front (pug) & back 
+
 ***
 
 ## Les PR sur la master
