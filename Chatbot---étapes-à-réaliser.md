@@ -36,6 +36,8 @@ OU BIEN
 
 **✓** Version 1.1, réalisée :  Permettre d'ajouter un module (avec une url d'appel d'API)
 
+- Permettre de passer d'un module à un autre grâce à un pattern
+
 # Bonus 2
 
 ## Une phrase a plusieurs réponses possibles, plusieurs phrases peuvent amener à une même réponse (relation m:n plutôt que 1:1)
