@@ -68,6 +68,9 @@
 [PR #47](https://github.com/WildCodeSchool/iaforall/pull/47) (FD)
 * **Inscription par le formulaire** : vérification de l'existence de l'utilisateur, écriture dans la base ; message d'erreur en cas de champ vide ou d'utilisateur déjà existant.
 
+[PR #49](https://github.com/WildCodeSchool/iaforall/pull/49) (FD)
+* Tags composés de plusieurs mots ok. Ils sont détectés correctement par la fonction autotagSentence.
+
 ***
 
 ## Les PR sur la master
