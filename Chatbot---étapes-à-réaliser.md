@@ -14,7 +14,7 @@
 **✓** Version 1 : Une phrase, une seule réponse. Relation 1:1.
 
 ## Comparer des phrases
-- version 1 : Parcourir tous les mots de la phrase, retourner les mots qui sont des 'keywords'.
+**✓** version 1 : Parcourir tous les mots de la phrase, retourner les mots qui sont des 'keywords'.
 -> "Quel temps fait-il demain à Lisbonne" retourne un objet ou tableau du type
 
 ```[{mot : 'demain', keyword : 'time'}, {mot : 'Lisbonne', keyword : 'place'}]```
