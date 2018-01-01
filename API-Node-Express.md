@@ -31,7 +31,7 @@
 * **Get** : Obtenir une liste de chatbots
   * récupère tous les chatbots dans la bdd
   * render chatbot/chatbot avec cette liste
-* **Post** : Accepter les données du formulaire "Nouveau chatbots"
+* **Post** : Envoyer les données du formulaire "Nouveau chatbots"
   * prend le json posté : **req.body.name** type *string*
   * écrit dans la bdd
   * renvoie le json du chatbot créé :
@@ -75,7 +75,7 @@
 * **Get** : Obtenir une liste de modules
   * récupère tous les modules dans la bdd
   * renvoie un json { modules: [module0] }
-* **Post** : Accepter les données du formulaire "Nouveau module"
+* **Post** : Envoyer les données du formulaire "Nouveau module"
   * lecture de **req.body** : **name**, **description**, **apiurl**
   * findOrCreate avec ces données
   * renvoie un json { modules: [module0] }
@@ -87,10 +87,10 @@
   * res.status(200).json({ servermessage: 'delete ok' })
 
 ### /moduleList
-* **Get** :
+* **Get** : Obtenir une liste de modules
   * lecture de **req.query.TagId**
   * récupère tous les modules dans la bdd ou seulement un si TagId est présent
-  * renvoie un json { modules: [module0, module1] }
+  * res.json({ modules: [module0, module1, ...] })
 
 
 
@@ -102,7 +102,7 @@
   * viser seulement les keywords qui portent un TagId précis : lecture de **req.query.TagId**
   * récupère tous les keywords dans la bdd ou seulement ceux portant le TagId si TagId est précisé
   * renvoie un json { Keywords: [{keyword0}, {keyword1}, ...] }
-* **Post** :
+* **Post** : Définir des nouveaux keywords : 'Paris' <=> <place>
   * lecture de **req.body** de la forme :
   {
     keywords :
@@ -111,11 +111,11 @@
       {text:'toto1', TagId:2}
     ]
   }
-  * bulkCreateOrUpdate avec ces données
+  * bulkCreateOrUpdate avec ces données (fonction créée à la main).
   * res
     .status(200)
     .json({ keywords: [{...}, {...}, ...], message: 'Bien écrit' })
-* **Delete** :
+* **Delete** : Supprimer un keyword
   * lecture de **req.body.id**
   * supprime de la bdd le keyword avec cet id
   * res.status(200).json({ servermessage: 'delete ok' })
@@ -129,13 +129,13 @@
   * viser seulement le tag qui portent un id précis : lecture de **req.query.id**
   * récupère tous les tags dans la bdd ou seulement celui portant l'id (si id est précisé)
   * renvoie un json { tags: [{tag0}, {tag1}, ...] }
-* **Post** :
+* **Post** : Définir un nouveau tag
   * lecture de la chaîne **req.body.text** :
   * findOrCreate avec cette donnée
   * res
     .status(200)
     .json({ tags: [{...}, {...}, ...] })
-* **Delete** :
+* **Delete** : Supprimer un tag
   * lecture de **req.body.id**
   * supprime de la bdd le tag avec cet id
   * res.status(200).json({ servermessage: 'delete ok' })
@@ -145,9 +145,45 @@
 
 
 ### /sentence
-* **Get** :
-* **Post** :
-* **Delete** :
+* **Get** : Obtenir une liste de phrases
+  * récupère toutes les phrases dans la bdd
+  * res.json({ Sentences: [{...}, {...}, ...] })
+* **Post** : Définir une nouvele phrase
+* lecture de **req.body** : **text**, **type** (type **INT**), **next** (type **INT**)
+  * findOrCreate avec ces données
+  * res.status(200).json({ sentence })
+
+* **Delete** : Supprimer une phrase
+* lecture de **req.body.id**
+* supprime de la bdd la phrase avec cet id
+* res.status(200).json({ servermessage: 'delete ok' })
 
 ### /sentenceAutotag
-* **Post** :
+* **Post** : Envoyer une phrase et obtenir la liste des keywords dans celle-ci
+  * lecture de la chaîne **req.body.sentence** :
+  * renvoyer un json :
+  ```
+  {
+
+    foundKeywords:
+
+     [ { text: 'Paris', TagId: 2, tag: 'place' },
+
+       { text: 'demain', TagId: 1, tag: 'time' } ],
+
+    pattern:
+
+     [ 'Quel temps fait-il demain à <place> ?',
+
+       'Quel temps fait-il <time> à Paris ?' ],
+
+    asAnArray:
+
+     [ [ 'Quel', 'temps', 'fait-il', 'demain', 'à', 'Paris', '?' ],
+
+       [ 'Quel', 'temps', 'fait-il', 'demain', 'à', 'Paris', '?' ] ],
+
+    originalSentence: 'Quel temps fait-il demain à Paris ?'
+
+  }
+  ```
