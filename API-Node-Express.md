@@ -187,3 +187,35 @@
 
   }
   ```
+
+Cela fonctionne pour des keywords faits de plusieurs mots :
+* Phrase 'Quel temps fait-il demain à San Fransisco ?'
+* Dans la bdd, keywords ```'Fransisco' <=> name``` et ```San Fransisco <=> city```
+Retour :
+
+  ```
+  {
+
+    foundKeywords:
+
+     [ { text: 'San Fransisco', TagId: 2, tag: 'city' },
+
+       { text: 'Fransisco', TagId: 1, tag: 'name' } ],
+
+    pattern:
+
+     [ 'Quel temps fait-il demain à <place> ?',
+
+       'Quel temps fait-il demain à San <name> ?' ],
+
+    asAnArray:
+
+     [ [ 'Quel', 'temps', 'fait-il', 'demain', 'à', 'San Fransisco', '?' ],
+
+       [ 'Quel', 'temps', 'fait-il', 'demain', 'à', 'San', 'Fransisco', '?' ] ],
+
+    originalSentence: 'Quel temps fait-il demain à San Fransisco ?'
+
+  }
+  ```
+**-> Ce qui est important est qu'on obtient un découpage différent en fonction du keyword.**
