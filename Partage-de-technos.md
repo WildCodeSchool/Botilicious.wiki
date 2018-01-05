@@ -9,6 +9,10 @@
 
 # NodeJS
 
+# API 
+
+* https://scotch.io/tutorials/document-your-already-existing-apis-with-swagger
+
 # Modèle MVC
 
 * https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
