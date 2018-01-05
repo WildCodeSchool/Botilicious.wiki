@@ -17,6 +17,7 @@
 
 * https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes
 * https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture
+* https://github.com/expressjs/flash
 
 # Chatbot
 * [Recast.ai](recast.ai) : Ont leur propre moteur de conversation
