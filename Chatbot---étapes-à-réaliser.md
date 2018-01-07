@@ -6,7 +6,7 @@
 ## Marquer certains mots comme 'keyword'
 **✓** Mots comme 'demain' marqué comme catégorie 'time'.
 
-'demain' en table keyword, 'time' en table *Categories*.
+Exemple : 'demain' en table keyword, 'time' en table *Categories*.
 
 **✓** Liaison par des foreign keys.
 
@@ -19,13 +19,13 @@
 
 ```[{mot : 'demain', keyword : 'time'}, {mot : 'Lisbonne', keyword : 'place'}]```
 
-PUIS DEUX CHOIX :
+Puis :
 
 -> On trouve la phrase "Quel temps fait-il <time> à <place> ?" dans les phrases. Cette phrase indique quelle est la suivante.
 
-OU BIEN
+sinon
 
--> On trouve le pattern 'time' 'place' dans la table pattern, qui indique quelle est l'id de la phrase à suivre.
+-> On trouve le pattern 'time' 'place' dans la table sentence, qui indique quelle est l'id de la phrase à suivre.
 
 # Bonus 1
 
