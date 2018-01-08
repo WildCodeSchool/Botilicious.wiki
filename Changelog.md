@@ -74,6 +74,9 @@
 [PR #54](https://github.com/WildCodeSchool/iaforall/pull/54) (FD)
 * Patterns ok. Enregistrement automatique des keywords d'après un pattern trouvé. *Adapter* version 0.1
 
+[PR #55](https://github.com/WildCodeSchool/iaforall/pull/55) (BC)
+* ajustement des tables dans les migrations et les modèles (afin que le npm install => création de la bdd marche bien). Création d'une page contact fonctionnelle.
+
 ***
 
 ## Les PR sur la master
