@@ -1,4 +1,4 @@
-Création des pattern de phrase par FabWild.
+Création des pattern de phrase par FabWild durant le weekend.
 
 Organisation des tâches de la semaine : 
 * Création de l'appel d'api : finaliser l'appel d'api pour qu'il soit fonctionnel et décider du mécanisme qui envoie l'api
