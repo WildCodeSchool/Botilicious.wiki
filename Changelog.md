@@ -71,6 +71,9 @@
 [PR #49](https://github.com/WildCodeSchool/iaforall/pull/49) (FD)
 * Tags composés de plusieurs mots ok. Ils sont détectés correctement par la fonction autotagSentence.
 
+[PR #54](https://github.com/WildCodeSchool/iaforall/pull/54) (FD)
+* Patterns ok. Enregistrement automatique des keywords d'après un pattern trouvé. *Adapter* version 0.1
+
 ***
 
 ## Les PR sur la master
