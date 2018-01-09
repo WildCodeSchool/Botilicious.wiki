@@ -77,6 +77,9 @@
 [PR #55](https://github.com/WildCodeSchool/iaforall/pull/55) (BC)
 * ajustement des tables dans les migrations et les modèles (afin que le npm install => création de la bdd marche bien). Création d'une page contact fonctionnelle.
 
+[PR #56](https://github.com/WildCodeSchool/iaforall/pull/56) (BC)
+*migration & seeders se génèrent bien. La connection au site avec un user ne plante plus
+
 ***
 
 ## Les PR sur la master
