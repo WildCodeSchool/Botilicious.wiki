@@ -94,6 +94,9 @@
 
 [PR #62](https://github.com/WildCodeSchool/iaforall/pull/62) (BC)
 * J'ai remplacé les chiffres par des mots dans la phrase qui permet de faire l'appel d'api. Exemple: Au lieu d'avoir 'meteo paris 2 15', on a 'meteo paris demain 15'
+
+[PR #63](https://github.com/WildCodeSchool/iaforall/pull/63) (BC)
+* Petit débug pour faire marcher l'heure (qui ne marchait lorsqu'on appelait jours + heures) pour la PR précédente.
 ***
 
 ## Les PR sur la master
