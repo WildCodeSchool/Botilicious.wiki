@@ -78,13 +78,13 @@
 * ajustement des tables dans les migrations et les modèles (afin que le npm install => création de la bdd marche bien). Création d'une page contact fonctionnelle.
 
 [PR #56](https://github.com/WildCodeSchool/iaforall/pull/56) (BC)
-*migration & seeders se génèrent bien. La connection au site avec un user ne plante plus
+* migration & seeders se génèrent bien. La connection au site avec un user ne plante plus
 
 [PR #57](https://github.com/WildCodeSchool/iaforall/pull/57) (AD)
-*Ajout de Webpack
+* Ajout de Webpack
 
 [PR #58](https://github.com/WildCodeSchool/iaforall/pull/59) (CV)
-*Le début de la déco, avec les logos, les favicons, les couleurs, la police et le premières mises à jour dans le footer
+* Le début de la déco, avec les logos, les favicons, les couleurs, la police et le premières mises à jour dans le footer
 
 ***
 
