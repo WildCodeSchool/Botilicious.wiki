@@ -83,8 +83,11 @@
 [PR #57](https://github.com/WildCodeSchool/iaforall/pull/57) (AD)
 * Ajout de Webpack
 
-[PR #58](https://github.com/WildCodeSchool/iaforall/pull/59) (CV)
+[PR #59](https://github.com/WildCodeSchool/iaforall/pull/59) (CV)
 * Le début de la déco, avec les logos, les favicons, les couleurs, la police et le premières mises à jour dans le footer
+
+[PR #60](https://github.com/WildCodeSchool/iaforall/pull/60) (CV)
+* La déco est quasi finie. Pour une raison mystérieuse le favicons ne s'affichent pas, je creuserai ça. Je suis passée sur les différentes pas et c'est plutôt pas mal. Je vais faire quelques vérifications.
 
 ***
 
