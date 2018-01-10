@@ -89,6 +89,9 @@
 [PR #60](https://github.com/WildCodeSchool/iaforall/pull/60) (CV)
 * La déco est quasi finie. Pour une raison mystérieuse le favicons ne s'affichent pas, je creuserai ça. Je suis passée sur les différentes pas et c'est plutôt pas mal. Je vais faire quelques vérifications.
 
+[PR #60](https://github.com/WildCodeSchool/iaforall/pull/61) (CV)
+* Une bricole dans la page index.pug
+
 ***
 
 ## Les PR sur la master
