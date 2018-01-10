@@ -80,6 +80,12 @@
 [PR #56](https://github.com/WildCodeSchool/iaforall/pull/56) (BC)
 *migration & seeders se génèrent bien. La connection au site avec un user ne plante plus
 
+[PR #57](https://github.com/WildCodeSchool/iaforall/pull/57) (AD)
+*Ajout de Webpack
+
+[PR #58](https://github.com/WildCodeSchool/iaforall/pull/59) (CV)
+*Le début de la déco, avec les logos, les favicons, les couleurs, la police et le premières mises à jour dans le footer
+
 ***
 
 ## Les PR sur la master
