@@ -14,3 +14,11 @@ Organisation des tâches de la semaine :
 * Logo, favicon et image du footer (CV)
 * Maj du Readme du projet (CV)
 * Pug et React (JD) avec Parcel
+
+# Jeudi 11 janvier 2018
+
+* Finaliser un module de démo qui fonctionne a minima
+* Rendre la page de démo user-friendly
+* Mettre un peu de peinture sur la partie React
+* Préparer le support Google de drive de présentation pour jeudi avec la déco et un plan cohérent
+* Héberger sur Heroku (CV avec Balthazar)
