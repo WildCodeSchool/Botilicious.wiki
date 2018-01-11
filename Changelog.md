@@ -97,6 +97,10 @@
 
 [PR #63](https://github.com/WildCodeSchool/iaforall/pull/63) (BC)
 * Petit débug pour faire marcher l'heure (qui ne marchait lorsqu'on appelait jours + heures) pour la PR précédente.
+
+[PR 66](https://github.com/WildCodeSchool/iaforall/pull/66/) (CV)
+* Beaucoup de déco, en particulier sur les pages intérieures et bcp de temps pour virer le css qui était en dur dans les pages pug 😡
+
 ***
 
 ## Les PR sur la master
