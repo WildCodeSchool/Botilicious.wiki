@@ -29,11 +29,7 @@
 ## Modules (entre autres) :
 * sequelize, express-sessions, nodemailer
 * Utilitaires :
-
   * eslint
-
   * brcrypt (installé, implémentation à venir)
-
   * lodash, faker
-
   * axios, request
