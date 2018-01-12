@@ -22,3 +22,9 @@ Organisation des tâches de la semaine :
 * Mettre un peu de peinture sur la partie React
 * Préparer le support Google de drive de présentation pour jeudi avec la déco et un plan cohérent
 * Héberger sur Heroku (CV avec Balthazar)
+
+# Vendredi 12 janvier 2018
+
+* Présentation : script, slides
+* Programmer une petite conversation de 5 ou 6 phrases
+* Préparer quelques screenshots de code pour illustrer la stack technique
