@@ -101,6 +101,10 @@
 [PR 66](https://github.com/WildCodeSchool/iaforall/pull/66/) (CV)
 * Beaucoup de déco, en particulier sur les pages intérieures et bcp de temps pour virer le css qui était en dur dans les pages pug 😡
 
+[PR 68](https://github.com/WildCodeSchool/iaforall/pull/68/) (JD)
+* Front React partiel 
+* Webpack configuré
+
 ***
 
 ## Les PR sur la master
