@@ -37,6 +37,7 @@ $ sequelize model:create --name Chatbot --attributes "name:string, description:s
 ### Changer la configuration des bdd
 fichier 'config.json', dans le dossier config :
 
+``` json
 >   "test": {
 >
 >     "username": "root",
@@ -50,6 +51,7 @@ fichier 'config.json', dans le dossier config :
 >     "dialect": "mysql"
 >
 >   },
+```
 
 devient
 
