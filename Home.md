@@ -1,4 +1,4 @@
-Welcome to the iaforall wiki!
+Welcome to the iaforall/Botilicious wiki
 
 # Stack 
 
