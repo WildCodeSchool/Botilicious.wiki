@@ -14,6 +14,6 @@ Welcome to the iaforall wiki!
 
 ## Rétrospectives 
 
-* [Retro sprint 1](https://github.com/WildCodeSchool/iaforall/wiki/Retro-sprint-1)
-* [Retro sprint 2](https://github.com/WildCodeSchool/iaforall/wiki/Retro-sprint-2) / [CR sprint 2](https://github.com/WildCodeSchool/iaforall/wiki/CR-Sprint-2)
+* [Retro sprint 1](https://github.com/WildCodeSchool/Botilicious/wiki/Sprint-1---Retro)
+* [Retro sprint 2](https://github.com/WildCodeSchool/iaforall/wiki/Retro-sprint-2)
 * [Retro sprint 3](https://github.com/WildCodeSchool/Botilicious/wiki/Sprint-3-Dailies)
