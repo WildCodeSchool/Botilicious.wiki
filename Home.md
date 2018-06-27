@@ -17,3 +17,4 @@ Welcome to the iaforall wiki!
 * [Retro sprint 1](https://github.com/WildCodeSchool/Botilicious/wiki/Sprint-1---Retro)
 * [Retro sprint 2](https://github.com/WildCodeSchool/Botilicious/wiki/Sprint-2---Retro)
 * [Retro sprint 3](https://github.com/WildCodeSchool/Botilicious/wiki/Sprint-3-Retro)
+* [Retro sprint 4](https://github.com/WildCodeSchool/Botilicious/wiki/Sprint-4-Retro)
